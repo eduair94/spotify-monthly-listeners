@@ -1,6 +1,6 @@
 # Spotify monthly listeners leaderboard
 
-The 100 artists with the most Spotify monthly listeners on **2026-12-05** (UTC), out of the 500 artists in [`artists.txt`](artists.txt). Updated once a day.
+The 100 artists with the most Spotify monthly listeners on **2026-12-06** (UTC), out of the 500 artists in [`artists.txt`](artists.txt). Updated once a day.
 
 Changes compare an artist's monthly listeners with the same artist's value 1 and 7 days earlier; — means there is no earlier value yet. World rank is Spotify's own global rank, which Spotify shows only for its most-listened artists (— for the others).
 
@@ -8,106 +8,106 @@ Changes compare an artist's monthly listeners with the same artist's value 1 and
 
 | # | Artist | Monthly listeners | 1-day change | 7-day change | Followers | World rank |
 |--:|:--|--:|--:|--:|--:|--:|
-| 1 | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | 122,683,890 | +351,879 (+0.29%) | -233,874 (-0.19%) | 91,483,251 | 1 |
-| 2 | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | 119,409,287 | +799,252 (+0.67%) | +4,075,598 (+3.53%) | 98,694,340 | 2 |
-| 3 | [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ) | 117,753,878 | +411,432 (+0.35%) | -83,477 (-0.07%) | 131,157,306 | 3 |
-| 4 | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | 114,405,906 | +152,697 (+0.13%) | -1,639,137 (-1.41%) | 78,470,845 | 4 |
-| 5 | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | 107,391,473 | +1,191,814 (+1.12%) | +6,816,520 (+6.78%) | 117,028,883 | 5 |
-| 6 | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | 96,789,852 | +505,962 (+0.53%) | +687,804 (+0.72%) | 167,517,956 | 6 |
-| 7 | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | 95,076,772 | -10,080 (-0.01%) | -4,588,499 (-4.60%) | 49,846,006 | 7 |
-| 8 | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | 94,694,923 | +302,670 (+0.32%) | +626,960 (+0.67%) | 120,495,516 | 8 |
-| 9 | [Bad Bunny](https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X) | 90,598,549 | +683,518 (+0.76%) | +929,310 (+1.04%) | 127,525,551 | 9 |
-| 10 | [Coldplay](https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU) | 90,354,472 | -98,073 (-0.11%) | +269,649 (+0.30%) | 66,464,576 | 10 |
-| 11 | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | 87,080,000 | +218,644 (+0.25%) | +3,181,635 (+3.79%) | 129,338,154 | 11 |
-| 12 | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | 84,936,110 | +143,695 (+0.17%) | -784,576 (-0.92%) | 43,305,547 | 12 |
-| 13 | [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp) | 81,120,146 | +10,750 (+0.01%) | -1,989,503 (-2.39%) | 47,495,243 | 13 |
-| 14 | [Sia](https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN) | 80,733,873 | +503,918 (+0.63%) | +5,223,142 (+6.92%) | 32,510,481 | 14 |
-| 15 | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | 80,354,046 | +700,461 (+0.88%) | +3,713,524 (+4.85%) | 37,786,129 | 15 |
-| 16 | [Michael Jackson](https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm) | 79,294,288 | +41,607 (+0.05%) | -6,995,937 (-8.11%) | 58,803,432 | 16 |
-| 17 | [Billie Eilish](https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH) | 77,485,373 | +197,461 (+0.26%) | -461,357 (-0.59%) | 132,574,616 | 18 |
-| 18 | [Maroon 5](https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP) | 76,926,475 | +120,658 (+0.16%) | +458,438 (+0.60%) | 49,897,668 | 19 |
-| 19 | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | 75,432,562 | +304,774 (+0.41%) | +434,949 (+0.58%) | 59,467,725 | 20 |
-| 20 | [Eminem](https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR) | 73,621,732 | +85,103 (+0.12%) | +195,407 (+0.27%) | 113,603,112 | 21 |
-| 21 | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | 72,658,110 | +178,336 (+0.25%) | -1,088,202 (-1.48%) | 62,905,273 | 22 |
-| 22 | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we) | 72,444,058 | +226,391 (+0.31%) | +762,705 (+1.06%) | 49,682,864 | 23 |
-| 23 | [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | 72,187,107 | +197,156 (+0.27%) | +490,909 (+0.68%) | 42,789,164 | 24 |
-| 24 | [Pitbull](https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg) | 72,075,179 | -4,068 (-0.01%) | -1,086,720 (-1.49%) | 13,721,047 | 25 |
-| 25 | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x) | 71,669,322 | +213,478 (+0.30%) | +779,361 (+1.10%) | 35,507,843 | 26 |
-| 26 | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | 71,661,483 | +214,436 (+0.30%) | +58,893 (+0.08%) | 68,825,431 | 27 |
-| 27 | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | 69,854,168 | +1,277,390 (+1.86%) | +11,030,476 (+18.75%) | 13,566,022 | 28 |
-| 28 | [Calvin Harris](https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY) | 69,377,353 | -29,379 (-0.04%) | -1,120,110 (-1.59%) | 24,421,034 | 29 |
-| 29 | [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb) | 69,052,329 | +287,835 (+0.42%) | +365,698 (+0.53%) | 12,623,684 | 30 |
-| 30 | [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg) | 68,832,351 | +131,171 (+0.19%) | +580,233 (+0.85%) | 49,673,522 | 31 |
-| 31 | [Daddy Yankee](https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m) | 68,481,820 | +185,433 (+0.27%) | +217,036 (+0.32%) | 41,316,654 | 32 |
-| 32 | [Harry Styles](https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3) | 64,908,900 | +200,686 (+0.31%) | +376,367 (+0.58%) | 36,546,794 | 34 |
-| 33 | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | 61,102,986 | +43,834 (+0.07%) | -898,473 (-1.45%) | 11,355,887 | 36 |
-| 34 | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60) | 60,684,337 | +101,097 (+0.17%) | -54,647 (-0.09%) | 49,707,391 | 37 |
-| 35 | [Arctic Monkeys](https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH) | 57,881,608 | +156,762 (+0.27%) | +559,041 (+0.98%) | 36,517,345 | 41 |
-| 36 | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | 57,551,437 | +358,080 (+0.63%) | +2,113,749 (+3.81%) | 31,467,567 | 42 |
-| 37 | [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy) | 57,125,843 | -29,352 (-0.05%) | +223,540 (+0.39%) | 37,979,218 | 43 |
-| 38 | [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | 56,324,425 | +394,524 (+0.71%) | +1,581,329 (+2.89%) | 36,307,425 | 45 |
-| 39 | [Linkin Park](https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz) | 55,914,950 | -66,968 (-0.12%) | -528,460 (-0.94%) | 37,139,756 | 48 |
-| 40 | [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9) | 55,886,905 | +50,335 (+0.09%) | +30,229 (+0.05%) | 6,255,460 | 49 |
-| 41 | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | 55,728,856 | +361,340 (+0.65%) | +433,968 (+0.78%) | 5,796,090 | 51 |
-| 42 | [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | 55,323,312 | +146,007 (+0.26%) | +824,144 (+1.51%) | 35,690,105 | 53 |
-| 43 | [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw) | 54,403,560 | +22,932 (+0.04%) | +61,685 (+0.11%) | 199,050,833 | 56 |
-| 44 | [Shawn Mendes](https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr) | 54,281,418 | +100,902 (+0.19%) | +754,602 (+1.41%) | 48,328,899 | 57 |
-| 45 | [Halsey](https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2) | 54,141,600 | -60,612 (-0.11%) | -136,295 (-0.25%) | 23,648,637 | 58 |
-| 46 | [Olivia Dean](https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW) | 52,839,369 | +408,989 (+0.78%) | +1,251,600 (+2.43%) | 5,751,914 | 59 |
-| 47 | [Alicia Keys](https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa) | 52,770,205 | +122,086 (+0.23%) | -616,265 (-1.15%) | 14,272,436 | 60 |
-| 48 | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY) | 52,445,273 | +170,971 (+0.33%) | +446,733 (+0.86%) | 42,590,028 | 62 |
-| 49 | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | 52,363,068 | +94,567 (+0.18%) | -39,138 (-0.07%) | 25,833,500 | 63 |
-| 50 | [JAŸ-Z](https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB) | 51,788,689 | +166,696 (+0.32%) | +482,002 (+0.94%) | 11,891,378 | 64 |
-| 51 | [Ellie Goulding](https://open.spotify.com/artist/0X2BH1fck6amBIoJhDVmmJ) | 51,698,531 | -17,640 (-0.03%) | -451,780 (-0.87%) | 14,317,795 | 65 |
-| 52 | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | 51,580,558 | -40,700 (-0.08%) | -1,767,951 (-3.31%) | 12,042,567 | 66 |
-| 53 | [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg) | 50,905,966 | +293,933 (+0.58%) | +573,985 (+1.14%) | 14,576,531 | 68 |
-| 54 | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp) | 50,752,197 | -74,562 (-0.15%) | -92,759 (-0.18%) | 22,385,927 | 69 |
-| 55 | [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66) | 50,631,979 | +241,768 (+0.48%) | +1,545,282 (+3.15%) | 52,487,268 | 70 |
-| 56 | [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny) | 50,429,651 | +73,233 (+0.15%) | +573,843 (+1.15%) | 17,676,085 | 71 |
-| 57 | [Pritam](https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU) | 49,901,102 | +9,942 (+0.02%) | -177,873 (-0.36%) | 79,817,257 | 72 |
-| 58 | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | 49,443,210 | +76,693 (+0.16%) | -351,694 (-0.71%) | 25,503,920 | 73 |
-| 59 | [JENNIE](https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M) | 49,217,057 | +126,207 (+0.26%) | -922,382 (-1.84%) | 17,314,420 | 75 |
-| 60 | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau) | 48,622,369 | +64,123 (+0.13%) | -160,322 (-0.33%) | 42,555,366 | 76 |
-| 61 | [Fleetwood Mac](https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X) | 48,317,680 | -14,372 (-0.03%) | -634,099 (-1.30%) | 16,290,648 | 77 |
-| 62 | [Charlie Puth](https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7) | 47,082,507 | +58,803 (+0.13%) | +644,238 (+1.39%) | 27,399,928 | 80 |
-| 63 | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | 47,056,097 | +222,669 (+0.48%) | +995,149 (+2.16%) | 10,412,352 | 81 |
-| 64 | [P!nk](https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR) | 46,871,028 | +29,398 (+0.06%) | -852,550 (-1.79%) | 19,340,706 | 82 |
-| 65 | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | 46,623,128 | +112,410 (+0.24%) | -351,774 (-0.75%) | 17,730,421 | 84 |
-| 66 | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | 46,264,377 | +942,020 (+2.08%) | +8,008,881 (+20.94%) | 11,568,440 | 85 |
-| 67 | [Wham!](https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM) | 46,152,099 | +1,214,244 (+2.70%) | +10,615,653 (+29.87%) | 3,539,932 | 86 |
-| 68 | [Ne-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj) | 45,663,311 | -5,299 (-0.01%) | -499,916 (-1.08%) | 11,838,444 | 87 |
-| 69 | [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | 45,626,249 | +60,402 (+0.13%) | +132,876 (+0.29%) | 13,164,779 | 88 |
-| 70 | [OneRepublic](https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ) | 45,555,607 | -15,001 (-0.03%) | -125,695 (-0.28%) | 20,259,540 | 89 |
-| 71 | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | 45,319,084 | +155,683 (+0.34%) | +532,851 (+1.19%) | 25,838,240 | 91 |
-| 72 | [DJ Snake](https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4) | 45,074,004 | +19,211 (+0.04%) | -211,334 (-0.47%) | 10,057,014 | 92 |
-| 73 | [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO) | 44,902,192 | +97,805 (+0.22%) | +288,794 (+0.65%) | 18,747,719 | 94 |
-| 74 | [Nicki Minaj](https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh) | 44,722,880 | +92,126 (+0.21%) | -397,980 (-0.88%) | 35,361,589 | 95 |
-| 75 | [Peso Pluma](https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ) | 44,033,903 | +206,335 (+0.47%) | +867,788 (+2.01%) | 31,656,719 | 96 |
-| 76 | [Red Hot Chili Peppers](https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5) | 43,638,368 | -12,891 (-0.03%) | -55,243 (-0.13%) | 25,756,974 | 97 |
-| 77 | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | 42,779,260 | -27,330 (-0.06%) | -1,076,158 (-2.45%) | 2,000,046 | 99 |
-| 78 | [Swae Lee](https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX) | 42,455,990 | +144,629 (+0.34%) | -179,909 (-0.42%) | 4,061,745 | 103 |
-| 79 | [Playboi Carti](https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD) | 42,278,564 | +127,989 (+0.30%) | +837,461 (+2.02%) | 17,177,931 | 104 |
-| 80 | [Don Omar](https://open.spotify.com/artist/33ScadVnbm2X8kkUqOkC6Z) | 42,237,634 | +63,012 (+0.15%) | +359,978 (+0.86%) | 20,946,092 | 106 |
-| 81 | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | 41,660,101 | +28,942 (+0.07%) | +909,435 (+2.23%) | 9,858,139 | 108 |
-| 82 | [Daniel Caesar](https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA) | 41,387,272 | +76,546 (+0.19%) | +645,849 (+1.59%) | 16,753,223 | 110 |
-| 83 | [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | 41,198,030 | +126,229 (+0.31%) | +575,349 (+1.42%) | 18,790,013 | 112 |
-| 84 | [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | 41,112,588 | +188,321 (+0.46%) | +643,432 (+1.59%) | 9,282,469 | 115 |
-| 85 | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | 41,062,068 | +266,188 (+0.65%) | +1,260,727 (+3.17%) | 3,395,639 | 116 |
-| 86 | [Alex Warren](https://open.spotify.com/artist/0fTSzq9jAh4c36UVb4V7CB) | 41,047,771 | +147,541 (+0.36%) | +40,994 (+0.10%) | 5,248,352 | 117 |
-| 87 | [Teddy Swims](https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump) | 40,565,385 | +143,484 (+0.35%) | +911,957 (+2.30%) | 7,249,337 | 119 |
-| 88 | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | 40,411,030 | +120,577 (+0.30%) | -1,031,088 (-2.49%) | 3,722,598 | 120 |
-| 89 | [Guns N' Roses](https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC) | 40,308,370 | +41,041 (+0.10%) | -78,688 (-0.19%) | 39,288,684 | 121 |
-| 90 | [Jason Derulo](https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y) | 40,252,520 | -80,981 (-0.20%) | -973,175 (-2.36%) | 12,993,046 | 122 |
-| 91 | [Selena Gomez](https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx) | 40,230,986 | +107,789 (+0.27%) | +88,766 (+0.22%) | 55,417,476 | 123 |
-| 92 | [Mac Miller](https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U) | 40,132,351 | +49,964 (+0.12%) | -42,923 (-0.11%) | 13,862,603 | 124 |
-| 93 | [Romeo Santos](https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP) | 39,906,542 | +175,874 (+0.44%) | +235,957 (+0.59%) | 33,300,707 | 126 |
-| 94 | [rusowsky](https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH) | 39,881,771 | +97,511 (+0.25%) | -363,701 (-0.90%) | 608,347 | 127 |
-| 95 | [The Cranberries](https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9) | 39,731,860 | -60,327 (-0.15%) | -619,238 (-1.53%) | 6,669,309 | 128 |
-| 96 | [J. Cole](https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5) | 39,483,995 | +122,036 (+0.31%) | +749,717 (+1.94%) | 29,389,830 | 129 |
-| 97 | [The Police](https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE) | 38,842,838 | -111,655 (-0.29%) | -611,790 (-1.55%) | 8,851,599 | 133 |
-| 98 | [RAYE](https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2) | 38,804,852 | +154,967 (+0.40%) | -494,747 (-1.26%) | 4,755,053 | 134 |
-| 99 | [Gorillaz](https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ) | 38,155,360 | -13,829 (-0.04%) | -295,425 (-0.77%) | 17,081,709 | 136 |
-| 100 | [Jennifer Lopez](https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR) | 38,091,009 | +22,367 (+0.06%) | -260,692 (-0.68%) | 15,056,184 | 137 |
+| 1 | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | 122,747,705 | +63,815 (+0.05%) | +1,100 (+0.00%) | 91,590,896 | 1 |
+| 2 | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | 120,136,326 | +727,039 (+0.61%) | +4,565,664 (+3.95%) | 98,796,098 | 2 |
+| 3 | [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ) | 117,874,328 | +120,450 (+0.10%) | +264,660 (+0.23%) | 131,320,762 | 3 |
+| 4 | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | 114,570,117 | +164,211 (+0.14%) | -1,048,138 (-0.91%) | 78,548,863 | 4 |
+| 5 | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | 108,434,178 | +1,042,705 (+0.97%) | +7,090,276 (+7.00%) | 117,115,066 | 5 |
+| 6 | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | 97,172,176 | +382,324 (+0.40%) | +1,195,617 (+1.25%) | 167,645,960 | 6 |
+| 7 | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | 95,052,371 | +357,448 (+0.38%) | +997,119 (+1.06%) | 120,662,446 | 7 |
+| 8 | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | 95,033,338 | -43,434 (-0.05%) | -3,822,989 (-3.87%) | 49,895,726 | 8 |
+| 9 | [Bad Bunny](https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X) | 91,085,273 | +486,724 (+0.54%) | +1,375,213 (+1.53%) | 127,674,537 | 9 |
+| 10 | [Coldplay](https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU) | 90,354,509 | +37 (+0.00%) | +158,404 (+0.18%) | 66,510,601 | 10 |
+| 11 | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | 87,281,624 | +201,624 (+0.23%) | +2,994,755 (+3.55%) | 129,378,728 | 11 |
+| 12 | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | 85,118,472 | +182,362 (+0.21%) | -388,734 (-0.45%) | 43,350,487 | 12 |
+| 13 | [Sia](https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN) | 81,406,001 | +672,128 (+0.83%) | +5,085,081 (+6.66%) | 32,525,540 | 13 |
+| 14 | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | 81,325,187 | +971,141 (+1.21%) | +4,206,054 (+5.45%) | 37,825,800 | 14 |
+| 15 | [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp) | 81,078,395 | -41,751 (-0.05%) | -1,750,676 (-2.11%) | 47,556,783 | 15 |
+| 16 | [Michael Jackson](https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm) | 79,244,492 | -49,796 (-0.06%) | -5,986,771 (-7.02%) | 58,990,885 | 16 |
+| 17 | [Billie Eilish](https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH) | 77,713,330 | +227,957 (+0.29%) | -62,711 (-0.08%) | 132,654,917 | 18 |
+| 18 | [Maroon 5](https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP) | 76,931,233 | +4,758 (+0.01%) | +405,572 (+0.53%) | 49,930,315 | 19 |
+| 19 | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | 75,687,869 | +255,307 (+0.34%) | +876,784 (+1.17%) | 59,620,212 | 20 |
+| 20 | [Eminem](https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR) | 73,754,822 | +133,090 (+0.18%) | +407,084 (+0.56%) | 113,654,819 | 21 |
+| 21 | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa) | 73,010,702 | +352,592 (+0.49%) | -469,121 (-0.64%) | 63,025,730 | 22 |
+| 22 | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we) | 72,613,599 | +169,541 (+0.23%) | +776,730 (+1.08%) | 49,712,902 | 23 |
+| 23 | [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | 72,295,710 | +108,603 (+0.15%) | +620,685 (+0.87%) | 42,815,478 | 24 |
+| 24 | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | 72,063,857 | +402,374 (+0.56%) | +437,229 (+0.61%) | 68,896,629 | 25 |
+| 25 | [Pitbull](https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg) | 71,940,837 | -134,342 (-0.19%) | -1,080,207 (-1.48%) | 13,735,380 | 26 |
+| 26 | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x) | 71,863,232 | +193,910 (+0.27%) | +797,122 (+1.12%) | 35,550,512 | 27 |
+| 27 | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | 71,307,774 | +1,453,606 (+2.08%) | +10,925,521 (+18.09%) | 13,580,586 | 28 |
+| 28 | [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb) | 70,268,153 | +1,215,824 (+1.76%) | +1,526,992 (+2.22%) | 12,659,486 | 29 |
+| 29 | [Calvin Harris](https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY) | 69,281,933 | -95,420 (-0.14%) | -920,229 (-1.31%) | 24,433,994 | 30 |
+| 30 | [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg) | 69,005,196 | +172,845 (+0.25%) | +680,422 (+1.00%) | 49,706,404 | 31 |
+| 31 | [Daddy Yankee](https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m) | 68,527,748 | +45,928 (+0.07%) | +283,879 (+0.42%) | 41,356,371 | 32 |
+| 32 | [Harry Styles](https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3) | 64,957,240 | +48,340 (+0.07%) | +451,208 (+0.70%) | 36,572,991 | 34 |
+| 33 | [Black Eyed Peas](https://open.spotify.com/artist/1yxSLGMDHlW21z4YXirZDS) | 61,103,551 | +565 (+0.00%) | -744,074 (-1.20%) | 11,371,184 | 36 |
+| 34 | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60) | 60,717,915 | +33,578 (+0.06%) | +89,732 (+0.15%) | 49,724,717 | 37 |
+| 35 | [Arctic Monkeys](https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH) | 58,114,471 | +232,863 (+0.40%) | +753,033 (+1.31%) | 36,567,012 | 41 |
+| 36 | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | 57,919,191 | +367,754 (+0.64%) | +2,097,837 (+3.76%) | 31,587,432 | 42 |
+| 37 | [Shreya Ghoshal](https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy) | 57,115,417 | -10,426 (-0.02%) | +103,048 (+0.18%) | 38,017,260 | 43 |
+| 38 | [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | 56,692,471 | +368,046 (+0.65%) | +1,832,816 (+3.34%) | 36,363,972 | 45 |
+| 39 | [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9) | 55,920,900 | +33,995 (+0.06%) | +56,051 (+0.10%) | 6,264,320 | 49 |
+| 40 | [Linkin Park](https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz) | 55,809,772 | -105,178 (-0.19%) | -522,788 (-0.93%) | 37,195,684 | 51 |
+| 41 | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | 55,805,657 | +76,801 (+0.14%) | +546,648 (+0.99%) | 5,828,513 | 52 |
+| 42 | [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | 55,546,261 | +222,949 (+0.40%) | +956,508 (+1.75%) | 35,722,616 | 53 |
+| 43 | [Arijit Singh](https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw) | 54,379,558 | -24,002 (-0.04%) | +11,903 (+0.02%) | 199,225,231 | 56 |
+| 44 | [Shawn Mendes](https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr) | 54,358,229 | +76,811 (+0.14%) | +738,956 (+1.38%) | 48,355,047 | 57 |
+| 45 | [Halsey](https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2) | 54,011,559 | -130,041 (-0.24%) | -275,857 (-0.51%) | 23,658,829 | 58 |
+| 46 | [Olivia Dean](https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW) | 53,330,758 | +491,389 (+0.93%) | +1,716,892 (+3.33%) | 5,780,606 | 59 |
+| 47 | [Alicia Keys](https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa) | 52,993,607 | +223,402 (+0.42%) | -224,947 (-0.42%) | 14,285,796 | 60 |
+| 48 | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY) | 52,664,677 | +219,404 (+0.42%) | +703,011 (+1.35%) | 42,616,113 | 61 |
+| 49 | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | 52,474,910 | +111,842 (+0.21%) | +136,181 (+0.26%) | 25,859,074 | 62 |
+| 50 | [JAŸ-Z](https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB) | 51,995,692 | +207,003 (+0.40%) | +706,369 (+1.38%) | 11,906,524 | 64 |
+| 51 | [Ellie Goulding](https://open.spotify.com/artist/0X2BH1fck6amBIoJhDVmmJ) | 51,633,951 | -64,580 (-0.12%) | -396,978 (-0.76%) | 14,327,898 | 65 |
+| 52 | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | 51,468,758 | -111,800 (-0.22%) | -1,559,593 (-2.94%) | 12,073,506 | 66 |
+| 53 | [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg) | 51,236,357 | +330,391 (+0.65%) | +893,501 (+1.77%) | 14,602,757 | 68 |
+| 54 | [Anuel AA](https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66) | 50,772,463 | +140,484 (+0.28%) | +1,285,877 (+2.60%) | 52,567,101 | 69 |
+| 55 | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp) | 50,687,642 | -64,555 (-0.13%) | -155,800 (-0.31%) | 22,395,946 | 70 |
+| 56 | [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny) | 50,601,496 | +171,845 (+0.34%) | +676,283 (+1.35%) | 17,684,400 | 71 |
+| 57 | [Pritam](https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU) | 49,889,302 | -11,800 (-0.02%) | -189,734 (-0.38%) | 79,925,249 | 72 |
+| 58 | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | 49,398,929 | -44,281 (-0.09%) | -287,152 (-0.58%) | 25,559,116 | 73 |
+| 59 | [JENNIE](https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M) | 49,084,098 | -132,959 (-0.27%) | -816,813 (-1.64%) | 17,351,953 | 75 |
+| 60 | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau) | 48,689,840 | +67,471 (+0.14%) | -72,553 (-0.15%) | 42,589,285 | 76 |
+| 61 | [Fleetwood Mac](https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X) | 48,300,969 | -16,711 (-0.03%) | -579,555 (-1.19%) | 16,306,559 | 77 |
+| 62 | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | 47,728,988 | +672,891 (+1.43%) | +1,581,304 (+3.43%) | 10,500,799 | 79 |
+| 63 | [Wham!](https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM) | 47,568,405 | +1,416,306 (+3.07%) | +10,564,866 (+28.55%) | 3,545,738 | 80 |
+| 64 | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | 47,443,901 | +1,179,524 (+2.55%) | +8,103,995 (+20.60%) | 11,574,059 | 81 |
+| 65 | [Charlie Puth](https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7) | 47,139,920 | +57,413 (+0.12%) | +638,811 (+1.37%) | 27,420,059 | 83 |
+| 66 | [P!nk](https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR) | 46,834,116 | -36,912 (-0.08%) | -695,159 (-1.46%) | 19,351,768 | 84 |
+| 67 | [Radiohead](https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb) | 46,713,016 | +89,888 (+0.19%) | -181,593 (-0.39%) | 17,760,304 | 85 |
+| 68 | [Ne-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj) | 45,675,699 | +12,388 (+0.03%) | -416,758 (-0.90%) | 11,851,220 | 87 |
+| 69 | [OneRepublic](https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ) | 45,570,191 | +14,584 (+0.03%) | -32,887 (-0.07%) | 20,271,200 | 89 |
+| 70 | [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | 45,561,429 | -64,820 (-0.14%) | +80,903 (+0.18%) | 13,172,051 | 90 |
+| 71 | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | 45,444,409 | +125,325 (+0.28%) | +585,951 (+1.31%) | 25,865,488 | 91 |
+| 72 | [DJ Snake](https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4) | 45,104,355 | +30,351 (+0.07%) | -15,842 (-0.04%) | 10,063,474 | 92 |
+| 73 | [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO) | 44,939,754 | +37,562 (+0.08%) | +247,360 (+0.55%) | 18,760,353 | 93 |
+| 74 | [Nicki Minaj](https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh) | 44,802,733 | +79,853 (+0.18%) | -194,067 (-0.43%) | 35,372,755 | 95 |
+| 75 | [Peso Pluma](https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ) | 44,233,112 | +199,209 (+0.45%) | +993,851 (+2.30%) | 31,680,769 | 96 |
+| 76 | [Red Hot Chili Peppers](https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5) | 43,583,150 | -55,218 (-0.13%) | -105,232 (-0.24%) | 25,774,498 | 98 |
+| 77 | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | 42,740,595 | -38,665 (-0.09%) | -963,754 (-2.21%) | 2,024,530 | 100 |
+| 78 | [Swae Lee](https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX) | 42,492,978 | +36,988 (+0.09%) | -33,229 (-0.08%) | 4,070,768 | 103 |
+| 79 | [Playboi Carti](https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD) | 42,432,787 | +154,223 (+0.36%) | +845,428 (+2.03%) | 17,199,015 | 104 |
+| 80 | [Don Omar](https://open.spotify.com/artist/33ScadVnbm2X8kkUqOkC6Z) | 42,359,844 | +122,210 (+0.29%) | +438,263 (+1.05%) | 20,986,571 | 105 |
+| 81 | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | 41,625,010 | -35,091 (-0.08%) | +803,163 (+1.97%) | 9,867,090 | 109 |
+| 82 | [Daniel Caesar](https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA) | 41,454,140 | +66,868 (+0.16%) | +658,593 (+1.61%) | 16,803,448 | 110 |
+| 83 | [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | 41,313,000 | +200,412 (+0.49%) | +771,707 (+1.90%) | 9,304,819 | 111 |
+| 84 | [Ashe](https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM) | 41,300,265 | +238,197 (+0.58%) | +1,391,466 (+3.49%) | 3,418,821 | 112 |
+| 85 | [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | 41,269,956 | +71,926 (+0.17%) | +565,785 (+1.39%) | 18,831,800 | 114 |
+| 86 | [Alex Warren](https://open.spotify.com/artist/0fTSzq9jAh4c36UVb4V7CB) | 41,106,372 | +58,601 (+0.14%) | +153,526 (+0.37%) | 5,264,708 | 116 |
+| 87 | [Teddy Swims](https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump) | 40,762,717 | +197,332 (+0.49%) | +974,659 (+2.45%) | 7,261,562 | 118 |
+| 88 | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | 40,516,286 | +105,256 (+0.26%) | -441,731 (-1.08%) | 3,734,440 | 120 |
+| 89 | [Guns N' Roses](https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC) | 40,344,875 | +36,505 (+0.09%) | -17,838 (-0.04%) | 39,317,275 | 121 |
+| 90 | [Selena Gomez](https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx) | 40,303,960 | +72,974 (+0.18%) | +214,483 (+0.54%) | 55,434,594 | 122 |
+| 91 | [Jason Derulo](https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y) | 40,161,846 | -90,674 (-0.23%) | -816,109 (-1.99%) | 12,999,368 | 123 |
+| 92 | [Mac Miller](https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U) | 40,160,567 | +28,216 (+0.07%) | +41,258 (+0.10%) | 13,879,436 | 124 |
+| 93 | [Romeo Santos](https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP) | 40,050,162 | +143,620 (+0.36%) | +404,092 (+1.02%) | 33,355,846 | 125 |
+| 94 | [rusowsky](https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH) | 39,970,504 | +88,733 (+0.22%) | -153,795 (-0.38%) | 611,410 | 126 |
+| 95 | [The Cranberries](https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9) | 39,653,089 | -78,771 (-0.20%) | -611,637 (-1.52%) | 6,680,261 | 128 |
+| 96 | [J. Cole](https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5) | 39,632,606 | +148,611 (+0.38%) | +850,258 (+2.19%) | 29,409,088 | 129 |
+| 97 | [RAYE](https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2) | 38,894,440 | +89,588 (+0.23%) | -234,482 (-0.60%) | 4,768,288 | 133 |
+| 98 | [The Police](https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE) | 38,810,521 | -32,317 (-0.08%) | -578,227 (-1.47%) | 8,860,614 | 134 |
+| 99 | [Jennifer Lopez](https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR) | 38,117,461 | +26,452 (+0.07%) | -242,509 (-0.63%) | 15,067,999 | 136 |
+| 100 | [Gorillaz](https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ) | 38,053,756 | -101,604 (-0.27%) | -385,981 (-1.00%) | 17,099,197 | 137 |
 
 ## Most listeners gained in 7 days
 
@@ -115,16 +115,16 @@ Among all 500 tracked artists.
 
 | # | Artist | Change | Monthly listeners |
 |--:|:--|--:|--:|
-| 1 | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | +11,030,476 (+18.75%) | 69,854,168 |
-| 2 | [Wham!](https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM) | +10,615,653 (+29.87%) | 46,152,099 |
-| 3 | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | +8,008,881 (+20.94%) | 46,264,377 |
-| 4 | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | +6,816,520 (+6.78%) | 107,391,473 |
-| 5 | [Sia](https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN) | +5,223,142 (+6.92%) | 80,733,873 |
-| 6 | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | +4,075,598 (+3.53%) | 119,409,287 |
-| 7 | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | +3,713,524 (+4.85%) | 80,354,046 |
-| 8 | [Laufey](https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO) | +3,560,246 (+13.35%) | 30,229,198 |
-| 9 | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | +3,181,635 (+3.79%) | 87,080,000 |
-| 10 | [Jamie Miller](https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6) | +2,269,836 (+11.06%) | 22,783,861 |
+| 1 | [Mariah Carey](https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ) | +10,925,521 (+18.09%) | 71,307,774 |
+| 2 | [Wham!](https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM) | +10,564,866 (+28.55%) | 47,568,405 |
+| 3 | [Kelly Clarkson](https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX) | +8,103,995 (+20.60%) | 47,443,901 |
+| 4 | [Ariana Grande](https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR) | +7,090,276 (+7.00%) | 108,434,178 |
+| 5 | [Sia](https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN) | +5,085,081 (+6.66%) | 81,406,001 |
+| 6 | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | +4,565,664 (+3.95%) | 120,136,326 |
+| 7 | [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | +4,206,054 (+5.45%) | 81,325,187 |
+| 8 | [Laufey](https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO) | +3,675,676 (+13.55%) | 30,810,930 |
+| 9 | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | +2,994,755 (+3.55%) | 87,281,624 |
+| 10 | [Jamie Miller](https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6) | +2,300,441 (+11.05%) | 23,111,193 |
 
 ## Most listeners lost in 7 days
 
@@ -132,16 +132,16 @@ Among all 500 tracked artists.
 
 | # | Artist | Change | Monthly listeners |
 |--:|:--|--:|--:|
-| 1 | [Michael Jackson](https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm) | -6,995,937 (-8.11%) | 79,294,288 |
-| 2 | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | -4,588,499 (-4.60%) | 95,076,772 |
-| 3 | [Nelly Furtado](https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc) | -2,924,238 (-7.55%) | 35,807,393 |
-| 4 | [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp) | -1,989,503 (-2.39%) | 81,120,146 |
-| 5 | [Chappell Roan](https://open.spotify.com/artist/7GlBOeep6PqTfFi59PTUUN) | -1,903,600 (-5.10%) | 35,442,252 |
-| 6 | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | -1,767,951 (-3.31%) | 51,580,558 |
-| 7 | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | -1,639,137 (-1.41%) | 114,405,906 |
-| 8 | [girl in red](https://open.spotify.com/artist/3uwAm6vQy7kWPS2bciKWx9) | -1,392,833 (-7.46%) | 17,289,738 |
-| 9 | [KATSEYE](https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn) | -1,279,741 (-4.14%) | 29,630,950 |
-| 10 | [DJ Goja](https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg) | -1,239,365 (-11.16%) | 9,869,461 |
+| 1 | [Michael Jackson](https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm) | -5,986,771 (-7.02%) | 79,244,492 |
+| 2 | [Lady Gaga](https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms) | -3,822,989 (-3.87%) | 95,033,338 |
+| 3 | [Nelly Furtado](https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc) | -2,512,175 (-6.58%) | 35,653,819 |
+| 4 | [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp) | -1,750,676 (-2.11%) | 81,078,395 |
+| 5 | [Chappell Roan](https://open.spotify.com/artist/7GlBOeep6PqTfFi59PTUUN) | -1,673,567 (-4.53%) | 35,263,353 |
+| 6 | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | -1,559,593 (-2.94%) | 51,468,758 |
+| 7 | [girl in red](https://open.spotify.com/artist/3uwAm6vQy7kWPS2bciKWx9) | -1,377,229 (-7.46%) | 17,080,857 |
+| 8 | [KATSEYE](https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn) | -1,124,900 (-3.67%) | 29,560,974 |
+| 9 | [Pitbull](https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg) | -1,080,207 (-1.48%) | 71,940,837 |
+| 10 | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | -1,048,138 (-0.91%) | 114,570,117 |
 
 ## Data
 
